@@ -8,7 +8,6 @@
 </head>
 <body>
 
-    <script src="./src/js/script.js"></script>
     <header>
         <h1>Meus Projetos</h1>
         <p>Os melhores Projetos Devs</p>
@@ -18,18 +17,20 @@
              <input type="button" class="cor" onclick="trocar('#fff')">
         </div>
     </header>
-    <main>
+    <main> 
         <button onclick="cardProdutos(produtos)">Mostrar Todos (map)</button>
         <button onclick="filtrarPromocoes()">Apenas Promoções (filter)</button>
         <button onclick="calcularTotal()">Calcular Total(reduce)</button>
 
-        <div clas="lista-produtos" id="grid"></div>
+        <div id="lista-produtos" class="grid"></div>
         <h2 id="resultado-total"></h2>
     </main>
 
     <footer>
         <p>&copy;-todos os direitos reservados</p>
     </footer>
+    
+     <script src="./src/js/script.js"></script>
     
 </body>
 </html>
