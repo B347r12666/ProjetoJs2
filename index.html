@@ -3,11 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Meus Projetos</title>
         <link rel="styelesheet" href="src/css/style.css">
 </head>
 <body>
+
     <script src="./src/js/script.js"></script>
+    <header>
+        <h1>Meus Projetos</h1>
+        <p>Os melhores Projetos Devs</p>
+        <div>
+            <input type="button" class="cor" onclick="trocar('#000000')">
+            <input type="button" class="cor" onclick="trocar('#000fff')">
+             <input type="button" class="cor" onclick="trocar('#fff')">
+        </div>
+    </header>
+    <main>
+        <button onclick="cardProdutos(produtos)">Mostrar Todos (map)</button>
+        <button onclick="filtrarPromocoes()">Apenas Promoções (filter)</button>
+        <button onclick="calcularTotal()">Calcular Total(reduce)</button>
+
+        <div clas="lista-produtos" id="grid"></div>
+        <h2 id="resultado-total"></h2>
+    </main>
+
+    <footer>
+        <p>&copy;-todos os direitos reservados</p>
+    </footer>
     
 </body>
 </html>
